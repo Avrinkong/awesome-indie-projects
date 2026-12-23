@@ -89,6 +89,11 @@ This repository showcases a variety of indie projects across different categorie
 
 ## 🛒 E-commerce
 
+| Logo | Name | Description | Platform | Tech Stack | Revenue (Optional) | Total Users | Released Date | Last Updated |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| — | [LabelTrim Pro](https://labeltrim.deepfundai.com/) | Browser-local 4x6 thermal shipping label cropper and SKU pick list for Etsy, Shopify, and eBay sellers (5 watermark-free single-label exports/day free, zero uploads) | Web | HTML, JavaScript, PDF.js | N/A | N/A | 12-11-2026 | 12-23-2026 |
+
+
 [⬆️ Go to Top](#-categories)
 
 ## 🧑‍🤝‍🧑 Community & Social
